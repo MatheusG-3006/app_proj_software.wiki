@@ -1,1 +1,1 @@
-<img width="1800" height="3000" alt="diagrama_sequencia_proj_software" src="https://github.com/user-attachments/assets/436ee832-938d-43d0-b295-bfc722d7f096" />
+<img width="784" height="1168" alt="WhatsApp Image 2026-05-02 at 15 09 58" src="https://github.com/user-attachments/assets/cab6e6a3-eb66-4b4e-b511-4c4aebd14bbe" />
