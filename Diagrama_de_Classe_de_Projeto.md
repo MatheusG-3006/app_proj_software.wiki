@@ -1,1 +1,1 @@
-<img width="1168" height="784" alt="WhatsApp Image 2026-05-02 at 15 16 00" src="https://github.com/user-attachments/assets/8663f8bb-83f8-4e21-9871-a3173718e607" />
+<img width="1485" height="1059" alt="ChatGPT Image 9 de mai  de 2026, 19_51_49" src="https://github.com/user-attachments/assets/f0839936-aa67-46b6-b8b6-3e46f58eb9e2" />
